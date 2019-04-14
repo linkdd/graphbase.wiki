@@ -8,6 +8,8 @@ Each node of the cluster expose an HTTP API providing the following features:
  - [Prometheus](https://prometheus.io/) metrics exporter, exposing metrics from the whole cluster
  - POST endpoint allowing to send requests using the Graphbase DSL
 
+Many of the graph related algorithms are done using the Map-Reduce framework [emapred](https://github.com/linkdd/emapred.git).
+
 # Index
 
  - [[HTTP API Reference]]
