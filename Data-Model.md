@@ -44,6 +44,7 @@ Its type is: ``graphs``.
 The Node entity is built from a Graph entity, and has the following properties:
 
  - ``{kind, register}`` : Node type
+ - ``{graph, register}`` : Graph reference
 
 Its type is: ``<GraphId>_nodes``
 
@@ -53,6 +54,7 @@ The Edge entity is built from a Graph and a source Node, and has the following p
 
  - ``{node, register}`` : Reference to the source node
  - ``{relationship, register}`` : Edge type
+ - ``{graph, register}`` : Graph reference
  - ``{neighbors, set}`` : Set of node references that this edge is connected to
 
 Its type is: ``<GraphId>_edges``.
