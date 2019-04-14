@@ -10,6 +10,7 @@ Each node of the cluster expose an HTTP API providing the following features:
 
 # Index
 
- - [[HTTP API Documentation]]
+ - [[HTTP API Reference]]
+ - [[How To: DSL]]
  - [[Data Model]]
  - [[Metadata and ACLs]]
