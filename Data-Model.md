@@ -1,22 +1,10 @@
-# Introduction
-
-Graphbase is a distributed graph oriented database built on top of a the [Riak](https://docs.riak.com/riak/kv/latest/index.html) distributed Key-Value store.
-
-Each node of the cluster expose an HTTP API providing the following features:
-
- - external authentication through the ``REMOTE_USER`` HTTP header whose value maps to a Graphbase user name
- - [Prometheus](https://prometheus.io/) metrics exporter, exposing metrics from the whole cluster
- - POST endpoint allowing to send requests using the Graphbase DSL
-
-# Data Model
-
-## About Riak
+# About Riak
 
 With Riak, **keys** are grouped into **[buckets](https://docs.riak.com/riak/kv/2.2.3/learn/concepts/buckets/index.html)** and a bucket can have a [data type]().
 
 Riak also provides [Conflict-Free Replicated Data Types](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type) ([for more informations](https://docs.riak.com/riak/kv/2.2.3/learn/concepts/crdts.1.html)), which Graphbase uses.
 
-## Low-Level Entity
+# Low-Level Entity
 
 An entity has the following attributes:
 
@@ -38,11 +26,11 @@ A property of an entity is a typed key (``{Key, Type}``) in the entity value. Th
  - flag : Boolean flag property value
  - register : Generic flag property value
 
-## High-Level Entities
+# High-Level Entities
 
 Built on top of the entity object, the *Graph*, *Node*, and *Edge* entities are the core framework of Graphbase.
 
-### Graph Entity
+## Graph Entity
 
 The Graph entity has the following properties:
 
@@ -51,7 +39,7 @@ The Graph entity has the following properties:
 
 Its type is: ``graphs``.
 
-### Node Entity
+## Node Entity
 
 The Node entity is built from a Graph entity, and has the following properties:
 
@@ -59,7 +47,7 @@ The Node entity is built from a Graph entity, and has the following properties:
 
 Its type is: ``<GraphId>_nodes``
 
-### Edge Entity
+## Edge Entity
 
 The Edge entity is built from a Graph and a source Node, and has the following properties:
 
