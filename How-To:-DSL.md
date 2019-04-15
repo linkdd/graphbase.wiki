@@ -52,6 +52,7 @@ Either:
  - [constant](#constant)
  - [list](#list)
  - [tuple](#tuple)
+ - [function call](#function-call)
 
 ## Variable Name
 
