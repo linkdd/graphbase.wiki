@@ -48,9 +48,10 @@ Syntax: ``/^[a-z][a-ZA-Z0-9_]$/``
 ## Expression
 
 Either:
- - [identifier](#identifier)
  - [variable name](#variable-name)
  - [constant](#constant)
+ - [list](#list)
+ - [tuple](#tuple)
 
 ## Variable Name
 
@@ -64,13 +65,24 @@ Syntax: ``/^[A-Z][a-ZA-Z0-9_]$/``
 | decimal | ``2.3`` |
 | integer | ``42`` |
 | string | ``"hello world"`` |
-| list | ``[ <elements> ]`` |
-| tuple | ``{ <elements> }``|
+
+## List
+
+Syntax: ``[ <elements> ]``
 
 Where ``elements`` is a comma (``,``) separated list of either:
 
+ - an [expression](#expression)
  - an [identifier](#identifier)
- - a [constant](#constant)
+
+## Tuple
+
+Syntax: ``{ <elements> }``
+
+Where ``elements`` is a comma (``,``) separated list of either:
+
+ - an [expression](#expression)
+ - an [identifier](#identifier)
 
 # Function List
 
