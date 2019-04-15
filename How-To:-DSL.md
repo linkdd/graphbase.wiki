@@ -122,7 +122,7 @@ ACLs = value(entities=filter(
     ]
 ));
 
-Graph = value(entities=Graph);
+Graph = value(entities=[Graph]);
 
 yield(Users);
 yield(ACLs);
